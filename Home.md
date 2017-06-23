@@ -1,3 +1,5 @@
+> **Note:** View the current working demo here: https://bkjohnson.github.io/roguelike-tutorial/index.html
+
 # Introduction
 
 This roguelike will be different from the "[official tutorial](https://www.reddit.com/r/roguelikedev/comments/6h4z09/roguelikedev_does_the_complete_roguelike_tutorial/)", and though I try to write descriptive commit messages, they are pretty small and sometimes it helps to have a more thorough explanation.  That's what this wiki will be for - I will do my best to explain *what* I did in each part as well as *why* I did it.  I'm writing this after I wrote part 0 of the tutorial but before any of the real features, so this will serve as a good starting point for what I aim to accomplish and how I plan to do it.
