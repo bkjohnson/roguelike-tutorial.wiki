@@ -9,3 +9,7 @@ For starters, I'm using JavaScript along with [rot.js](http://ondras.github.io/r
 + Using JavaScript gives me access to any Node package through `npm` and any bower package through `bower`, and I frankly believe that there is more utility in those two ecosystems than there is in `pip` or any other Python ecosystem (at least for this kind of project).
 + Though JavaScript is traditionally used in a browser, I'm going to use [Electron](https://electron.atom.io/) in order to create a desktop game using web technologies.  In my opinion a desktop game feels more legitimate than a browser game, similarly to how corked wine is perceived as better than wine that has a metal cap.  
 + Where appropriate, I will be able to use [Web Components](https://www.webcomponents.org/) to (hopefully) create a more manageable user interface.
+
+# Tutorial Parts
+
+### [Part 0](https://github.com/bkjohnson/roguelike-tutorial/wiki/Part-0)
